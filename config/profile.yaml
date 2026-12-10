@@ -51,17 +51,17 @@ education:
   - degree: "State Engineer's Degree in Network and Computer Science"
     school: "Moroccan School of Engineering (EMSI), Tangier, Morocco"
     years: "2021 - 2024"
-    logo: "/images/emsi_logo.png"
+    logo: "https://upload.wikimedia.org/wikipedia/commons/2/2a/OOjs_UI_icon_academic-progressive.svg"
 
   - degree: "Specialized Technician Diploma in Network and Computer Science"
     school: "Specialized Institute of Applied Technology (ISTA), Khenifra, Morocco"
     years: "2019 - 2021"
-    logo: "/images/ista_logo.png"
+    logo: "https://upload.wikimedia.org/wikipedia/commons/2/2a/OOjs_UI_icon_academic-progressive.svg"
 
   - degree: "Scientific Baccalaureate"
     school: "Moulay Rachid High School"
     years: "2018 - 2019"
-    logo: "/images/moulay_rachid_logo.png"
+    logo: "https://upload.wikimedia.org/wikipedia/commons/2/2a/OOjs_UI_icon_academic-progressive.svg"
     description: "Experimental Sciences - Physics"
 
 
@@ -74,7 +74,7 @@ workExperience:
   - title: "IT Engineer | Infrastructure, Networking & Cybersecurity"
     company: "Aumovio"
     years: "Mar 2026 - Present"
-    logo: "/images/aumovio_logo.svg"
+    logo: "💼"
     description:
       - "Manage and maintain Microsoft Azure environments, including virtual machines and cloud networking."
       - "Administer local IT infrastructure, including networks, servers, and workstations."
@@ -94,7 +94,7 @@ workExperience:
   - title: "Systems Administrator"
     company: "Mavistro"
     years: "Jul 2024 - Mar 2026"
-    logo: "/images/mavistro_logo.png"
+    logo: "💼"
     description:
       - "Managed Microsoft Azure infrastructure, including virtual machines and cloud networking."
       - "Administered Microsoft 365 users, licenses, and mailboxes through the admin portal and PowerShell."
@@ -115,7 +115,7 @@ workExperience:
   - title: "Network & Security Engineer"
     company: "Cires Technologies"
     years: "Mar 2024 - Jul 2024"
-    logo: "/images/cires_logo.png"
+    logo: "💼"
     description:
       - "Designed and implemented a centralized log management infrastructure."
       - "Designed log management architecture covering log generation, collection, analysis, storage, and monitoring."
@@ -207,7 +207,7 @@ skills:
       proficiency: "Intermediate"
       description: "Programming fundamentals and problem-solving."
 
-  Systems & Infrastructure:
+  Systems:
     - name: "Windows Server"
       logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg"
       proficiency: "Advanced"
@@ -238,7 +238,7 @@ skills:
       proficiency: "Intermediate"
       description: "Virtualization and virtual machine management."
 
-  Networking & Security:
+  Networking:
     - name: "Cisco Networking"
       logo: "https://upload.wikimedia.org/wikipedia/commons/0/08/Cisco_logo_blue_2016.svg"
       proficiency: "Advanced"
@@ -254,10 +254,7 @@ skills:
       proficiency: "Intermediate"
       description: "Firewall administration, network security, VPNs, and access control."
 
-    - name: "TISAX"
-      logo: "https://upload.wikimedia.org/wikipedia/commons/2/2a/OOjs_UI_icon_academic-progressive.svg"
-      proficiency: "Professional experience"
-      description: "IT security compliance, audit preparation, documentation, and coordination."
+
 
   Cloud & DevOps:
     - name: "Microsoft Azure"
@@ -285,7 +282,7 @@ skills:
       proficiency: "Experienced"
       description: "DNS management, SSL certificates, firewall rules, and web security."
 
-  Monitoring & Cybersecurity:
+  Cybersecurity:
     - name: "Elastic Stack (ELK)"
       logo: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Elasticsearch_logo.svg"
       proficiency: "Experienced"
@@ -300,6 +297,11 @@ skills:
       logo: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Nagios_logo.svg"
       proficiency: "Intermediate"
       description: "Network and infrastructure monitoring."
+
+      - name: "TISAX"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/2/2a/OOjs_UI_icon_academic-progressive.svg"
+      proficiency: "Professional experience"
+      description: "IT security compliance, audit preparation, documentation, and coordination."
 
   Web & Databases:
     - name: "HTML & CSS"
