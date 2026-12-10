@@ -16,7 +16,7 @@ profile:
   headline: "IT Engineer"
   email: "hamzaachahboune1949@gmail.com"
   location: null
-  profileImage: "/public/images/hamzapic.png"
+  profileImage: "/images/hamzapic.png"
 
   links:
     - name: "LinkedIn"
