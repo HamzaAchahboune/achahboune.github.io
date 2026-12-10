@@ -12,46 +12,35 @@
 # =====================================================
 
 profile:
-  name: "[Your Name]"
-  headline: "Student @ [Your University]"
-  email: "your-email@gmail.com"
+  name: "Hamza Achahboune"
+  headline: "IT Engineer"
+  email: "hamzaachahboune1949@gmail.com"
   location: null
   profileImage: "https://github.com/pm25.png"
 
   links:
     - name: "LinkedIn"
-      url: "https://www.linkedin.com/in/[your-linkedin]"
+      url: "https://www.linkedin.com/in/achahboune-hamza/"
       icon:
         name: "FaLinkedin"
         package: "react-icons/fa6"
 
-    - name: "Google Scholar"
-      url: "https://scholar.google.com/citations?user=[your-id]"
-      icon:
-        name: "FaGoogleScholar"
-        package: "react-icons/fa6"
-
     - name: "Résumé"
-      url: "/pdf/sample-resume.pdf"
+      url: "/pdf/achahbouneCV.pdf"
       icon:
         name: "FaRegIdBadge"
         package: "react-icons/fa6"
 
     - name: "Github"
-      url: "https://github.com/[your-github]"
+      url: "https://github.com/HamzaAchahboune"
       icon:
         name: "FaGithub"
         package: "react-icons/fa6"
 
-    - name: "Facebook"
-      url: "https://www.facebook.com/[your-facebook]"
-      icon:
-        name: "FaSquareFacebook"
-        package: "react-icons/fa6"
 
   # you can use HTML syntax here (e.g. <br/>, <a>, <strong>, ...)
   biography: |
-    Hi! I'm <strong>[Your Name]</strong>, a <em>[Your Title]</em> passionate about <em>[field or topic]</em>. Currently, I work as <em>[current role]</em> at <em>[organization]</em>, where I <em>[briefly describe your work or mission]</em>. 
+    Hi! I'm <strong>Hamza ACHAHBOUNE</strong>, a <em>IT engineer</em> passionate about <em>[field or topic]</em>. Currently, I work as <em>[current role]</em> at <em>[organization]</em>, where I <em>[briefly describe your work or mission]</em>. 
     With a background in <em>[academic or professional background]</em>, I've developed strong interests in <em>[key interests or specialties]</em> and have contributed to projects like <i>[example project]</i> and <i>[another example]</i>, all focused on <em>[broader goal or impact]</em>.
     <div class="my-2"></div>
     Outside of work, I enjoy <em>[hobbies or personal interests]</em>, which inspire creativity and keep me energized. Thanks for visiting! Feel free to <a href="mailto:[your-email@example.com]" target="_blank" rel="noopener noreferrer">reach out</a> to connect.
@@ -161,76 +150,158 @@ services:
 
 skills:
   Programming:
-    - name: "[Name]"
-      logo: "https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg"
-      proficiency: "[Proficiency]"
-      description: "[Description]"
+    - name: "PowerShell"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/2/2f/PowerShell_5.0_icon.png"
+      proficiency: "Advanced"
+      description: "Automation of IT administration tasks, Microsoft 365 management, user provisioning, and infrastructure scripting."
 
     - name: "Python"
       logo: "https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg"
-      proficiency: Experienced
-      description: null
+      proficiency: "Intermediate"
+      description: "Scripting, automation, and development of IT-related tools."
 
-    - name: "JavaScript"
-      logo: "https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg"
-      proficiency: Fluent
-      description: null
+    - name: "Java"
+      logo: "https://upload.wikimedia.org/wikipedia/en/3/30/Java_programming_language_logo.svg"
+      proficiency: "Intermediate"
+      description: "Object-oriented programming and application development."
 
-  Web:
-    - name: "React"
-      logo: "https://upload.wikimedia.org/wikipedia/commons/3/30/React_Logo_SVG.svg"
-      proficiency: Advanced
-      description: null
+    - name: "C++"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg"
+      proficiency: "Intermediate"
+      description: "Programming fundamentals and problem-solving."
+      
+ Systems & Infrastructure:
+    - name: "Windows Server"
+      logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg"
+      proficiency: "Advanced"
+      description: "Server administration, Active Directory, DNS, DHCP, Group Policy, and WSUS."
 
-    - name: "Typescript"
-      logo: "https://upload.wikimedia.org/wikipedia/commons/f/f5/Typescript.svg"
-      proficiency: Fluent
-      description: null
+    - name: "Linux"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/3/35/Tux.svg"
+      proficiency: "Experienced"
+      description: "Administration and troubleshooting of Ubuntu, Red Hat, and Kali Linux environments."
 
-    - name: "TailwindCSS"
-      logo: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Tailwind_CSS_Logo.svg"
-      proficiency: Fluent
-      description: null
+    - name: "Active Directory"
+      logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg"
+      proficiency: "Advanced"
+      description: "User and group management, authentication, Group Policy, and access control."
 
-    - name: "Next.js"
-      logo: "https://logo.svgcdn.com/devicon/nextjs-original.png"
-      proficiency: Fluent
-      description: null
+    - name: "Microsoft 365"
+      logo: "https://cdn.worldvectorlogo.com/logos/microsoft-365.svg"
+      proficiency: "Advanced"
+      description: "Administration of users, licenses, mailboxes, and services using the admin portal and PowerShell."
 
-  Machine Learning:
-    - name: "PyTorch"
-      logo: "https://upload.wikimedia.org/wikipedia/commons/1/10/PyTorch_logo_icon.svg"
-      proficiency: Experienced
-      description: null
+    - name: "VMware"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Vmware.svg"
+      proficiency: "Experienced"
+      description: "Virtual machine management, vSphere, and virtual infrastructure administration."
 
-    - name: "TensorFlow"
-      logo: "https://upload.wikimedia.org/wikipedia/commons/2/2d/Tensorflow_logo.svg"
-      proficiency: Fluent
-      description: null
+    - name: "Proxmox"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Proxmox_Server_Solutions_Logo.svg"
+      proficiency: "Intermediate"
+      description: "Virtualization and virtual machine management."
+      
+   Networking & Security:
+    - name: "Cisco Networking"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/0/08/Cisco_logo_blue_2016.svg"
+      proficiency: "Advanced"
+      description: "Routing, switching, VLANs, LAN/WAN, TCP/IP, DHCP, and network troubleshooting."
 
-    - name: "Keras"
-      logo: "https://upload.wikimedia.org/wikipedia/commons/a/ae/Keras_logo.svg"
-      proficiency: Fluent
-      description: null
+    - name: "Cisco ISE"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/0/08/Cisco_logo_blue_2016.svg"
+      proficiency: "Intermediate"
+      description: "Network Access Control (NAC), authentication, and network access policies."
 
-  Research:
-    - name: "Machine Learning"
+    - name: "Fortinet"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/6/62/Fortinet_logo.svg"
+      proficiency: "Intermediate"
+      description: "Firewall administration, network security, VPNs, and access control."
+
+    - name: "TISAX"
       logo: "https://upload.wikimedia.org/wikipedia/commons/2/2a/OOjs_UI_icon_academic-progressive.svg"
-      proficiency: 2020 - Current
-      description: "General machine learning methods and applied research."
+      proficiency: "Professional experience"
+      description: "IT security compliance, audit preparation, documentation, and coordination."    
+      
+Cloud & DevOps:
+    - name: "Microsoft Azure"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Microsoft_Azure.svg"
+      proficiency: "Experienced"
+      description: "Virtual machines, cloud infrastructure, networking, and resource management."
 
-    - name: "Representation Learning"
-      logo: "https://upload.wikimedia.org/wikipedia/commons/2/2a/OOjs_UI_icon_academic-progressive.svg"
-      proficiency: 2024 - 2025
-      description: "Learning meaningful embeddings and feature representations from data."
+    - name: "Docker"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/4/4e/Docker_%28container_engine%29_logo.svg"
+      proficiency: "Intermediate"
+      description: "Containerization and deployment of application environments."
+
+    - name: "Ansible"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/2/24/Ansible_logo.svg"
+      proficiency: "Intermediate"
+      description: "Infrastructure automation, configuration management, and deployment playbooks."
+
+    - name: "GitLab CI/CD"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/e/e1/GitLab_logo.svg"
+      proficiency: "Experienced"
+      description: "CI/CD pipeline configuration, deployment automation, and repository management."
+
+    - name: "Cloudflare"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/9/94/Cloudflare_Logo.png"
+      proficiency: "Experienced"
+      description: "DNS management, SSL certificates, firewall rules, and web security."
+
+Monitoring & Cybersecurity:
+    - name: "Elastic Stack (ELK)"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Elasticsearch_logo.svg"
+      proficiency: "Experienced"
+      description: "Centralized logging, log analysis, monitoring, and SIEM implementation."
+
+    - name: "Zabbix"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/6/6f/Zabbix_logo.svg"
+      proficiency: "Intermediate"
+      description: "Infrastructure monitoring, availability tracking, and incident detection."
+
+    - name: "Nagios"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Nagios_logo.svg"
+      proficiency: "Intermediate"
+      description: "Network and infrastructure monitoring."
+      
+Web & Databases:
+    - name: "HTML & CSS"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg"
+      proficiency: "Intermediate"
+      description: "Website structure, styling, and basic web development."
+
+    - name: "PHP"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/2/27/PHP-logo.svg"
+      proficiency: "Intermediate"
+      description: "Server-side scripting and web development."
+
+    - name: "WordPress"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/9/98/WordPress_blue_logo.svg"
+      proficiency: "Experienced"
+      description: "Website creation, administration, hosting, and domain configuration."
+
+    - name: "SQL"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/8/87/Sql_data_base_with_logo.png"
+      proficiency: "Intermediate"
+      description: "Database querying and management using Oracle, SQLite, and SQL Server."
 
   Language:
-    - name: "English"
-      logo: "https://upload.wikimedia.org/wikipedia/commons/e/e0/OOjs_UI_icon_language-ltr-progressive.svg"
-      proficiency: Fluent
-      description: "Professional working proficiency."
-
-    - name: "Taiwanese Hokkien"
+    - name: "Arabic"
       logo: "https://upload.wikimedia.org/wikipedia/commons/e/e0/OOjs_UI_icon_language-ltr-progressive.svg"
       proficiency: Native
-      description: "Native fluency."
+      description: "Native speaker"
+
+    - name: "Tamazight"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/e/e0/OOjs_UI_icon_language-ltr-progressive.svg"
+      proficiency: Native
+      description: "Native speaker of Tamazight, an Indigenous Amazigh language widely spoken in Morocco, particularly in the Atlas Mountains."
+      
+    - name: "English"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/e/e0/OOjs_UI_icon_language-ltr-progressive.svg"
+      proficiency: Professional proficiency
+      description: "Comfortable communicating in professional environments, including meetings, technical discussions, and written correspondence"
+
+    - name: "French"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/e/e0/OOjs_UI_icon_language-ltr-progressive.svg"
+      proficiency: Professional proficiency
+      description: "Able to communicate professionally in meetings, emails, and everyday workplace interactions."
