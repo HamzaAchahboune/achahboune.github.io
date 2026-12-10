@@ -254,8 +254,6 @@ skills:
       proficiency: "Intermediate"
       description: "Firewall administration, network security, VPNs, and access control."
 
-
-
   Cloud & DevOps:
     - name: "Microsoft Azure"
       logo: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Microsoft_Azure.svg"
@@ -298,7 +296,7 @@ skills:
       proficiency: "Intermediate"
       description: "Network and infrastructure monitoring."
 
-      - name: "TISAX"
+    - name: "TISAX"
       logo: "https://upload.wikimedia.org/wikipedia/commons/2/2a/OOjs_UI_icon_academic-progressive.svg"
       proficiency: "Professional experience"
       description: "IT security compliance, audit preparation, documentation, and coordination."
