@@ -40,50 +40,95 @@ profile:
 
   # you can use HTML syntax here (e.g. <br/>, <a>, <strong>, ...)
   biography: |
-    Hi! I'm <strong>Hamza ACHAHBOUNE</strong>, a <em>IT engineer</em> passionate about <em>[field or topic]</em>. Currently, I work as <em>[current role]</em> at <em>[organization]</em>, where I <em>[briefly describe your work or mission]</em>. 
-    With a background in <em>[academic or professional background]</em>, I've developed strong interests in <em>[key interests or specialties]</em> and have contributed to projects like <i>[example project]</i> and <i>[another example]</i>, all focused on <em>[broader goal or impact]</em>.
+    Hi! I'm <strong>Hamza ACHAHBOUNE</strong>, an <em>IT Engineer</em> passionate about technology, cybersecurity, artificial intelligence, and innovation.
+    With an engineering background in Networks and Computer Science, I have hands-on experience in IT infrastructure, cloud computing, system administration, networking, and cybersecurity. Throughout my journey, I've worked on projects involving <em>SIEM, centralized log management, infrastructure automation, cloud environments, and network security</em>.
+    I'm particularly interested in exploring how emerging technologies can solve real-world challenges. My interests include <em>AI-powered solutions, cybersecurity, and smart agriculture</em>, especially the use of technology to make farming more efficient, sustainable, and intelligent.
     <div class="my-2"></div>
-    Outside of work, I enjoy <em>[hobbies or personal interests]</em>, which inspire creativity and keep me energized. Thanks for visiting! Feel free to <a href="mailto:[your-email@example.com]" target="_blank" rel="noopener noreferrer">reach out</a> to connect.
+    My ambition goes beyond keeping up with technological progress. I want to contribute to the evolution of Morocco's tech ecosystem by building practical solutions, exploring new ideas, and helping transform innovation into real-world impact.
+    I'm always learning, experimenting, and looking for opportunities to turn ideas into solutions.
+    <div class="my-2"></div>
+    Thanks for visiting my portfolio! Feel free to <a href="mailto:hamzaachahboune1949@gmail.com" target="_blank" rel="noopener noreferrer">get in touch</a>. I'm always happy to connect, exchange ideas, and collaborate.
+
 
 # # =====================================================
 # # 🎓 Education Section
 # # =====================================================
 
+
 education:
-  - degree: "Ph.D. in [Field]"
-    school: "[University Name]"
-    years: "20XX - Present"
-    logo: "https://upload.wikimedia.org/wikipedia/en/a/a1/Arizona_State_University_seal.svg"
+  - degree: "State Engineer's Degree in Network and Computer Science"
+    school: "Moroccan School of Engineering (EMSI), Tangier, Morocco"
+    years: "2021 - 2024"
+    logo: "/images/emsi_logo.png"
 
-  - degree: "M.S. in Computer Science"
-    school: "National Taiwan University"
-    years: "2020 - 2022"
-    logo: "/images/ntu_logo.svg"
+  - degree: "Specialized Technician Diploma in Network and Computer Science"
+    school: "Specialized Institute of Applied Technology (ISTA), Khenifra, Morocco"
+    years: "2019 - 2021"
+    logo: "/images/ista_logo.png"
 
-  - degree: "B.S. in Computer Science"
-    school: "National Chengchi University"
-    years: "2018 - 2020"
-    logo: "/images/nccu_logo.svg"
+  - degree: "Scientific Baccalaureate"
+    school: "Moulay Rachid High School"
+    years: "2018 - 2019"
+    logo: "/images/moulay_rachid_logo.png"
+    description: "Experimental Sciences - Physics"
+
 
 # # =====================================================
 # # 💼 Work Experience Section
 # # =====================================================
 
+
 workExperience:
-  - title: "[Job Title]"
-    company: "[Company Name]"
-    years: "20XX - Present"
-    logo: "/images/nvidia_logo.webp"
+  - title: "IT Engineer | Infrastructure, Networking & Cybersecurity"
+    company: "Aumovio"
+    years: "Mar 2026 - Present"
+    logo: "/images/aumovio_logo.svg"
+    description:
+      - "Manage and maintain Microsoft Azure environments, including virtual machines and cloud networking."
+      - "Administer local IT infrastructure, including networks, servers, and workstations."
+      - "Provide Level 1 and Level 2 IT support and troubleshoot technical incidents."
+      - "Manage LAN, VLAN, DNS, DHCP, and IP addressing through QIP."
+      - "Contribute to network security and Network Access Control (NAC) deployment using Cisco ISE."
+      - "Manage user identities, accounts, permissions, and access rights (IAM)."
+      - "Act as Local TISAX Responsible (LTR) and coordinate TISAX audit preparation."
+      - "Contribute to industrial cybersecurity (PCSA) and production environment security."
+      - "Support IATF 16949 audit preparation and IT compliance requirements."
+      - "Manage IT assets, inventories, and CMDB records."
+      - "Administer industrial equipment and mobile devices using SOTI MobiControl."
+      - "Develop IT procedures, Business Continuity Plans (BCP), and emergency plans."
+      - "Coordinate IT projects with regional and international teams."
+      - "Manage IT vendors, procurement, and technology solutions."
 
-  - title: "Software Engineering Intern"
-    company: "Google"
-    years: "Jul 2022 - Sep 2022"
-    logo: "/images/google_logo.svg"
+  - title: "Systems Administrator"
+    company: "Mavistro"
+    years: "Jul 2024 - Mar 2026"
+    logo: "/images/mavistro_logo.png"
+    description:
+      - "Managed Microsoft Azure infrastructure, including virtual machines and cloud networking."
+      - "Administered Microsoft 365 users, licenses, and mailboxes through the admin portal and PowerShell."
+      - "Automated IT administration tasks, including user and mailbox provisioning, using PowerShell scripts."
+      - "Managed GitLab servers and configured CI/CD pipelines for automated deployments."
+      - "Used Docker for application containerization and VMware for virtualization."
+      - "Developed Ansible playbooks for automated server configuration and deployment."
+      - "Managed SSL certificates, including generation, renewal, and automation."
+      - "Configured and secured domains and DNS through Cloudflare, GoDaddy, and cPanel."
+      - "Implemented Cloudflare firewall rules, DNS policies, and web security configurations."
+      - "Handled Helpdesk tickets and resolved hardware, software, network, and VPN incidents."
+      - "Maintained IT equipment, including laptops, printers, and peripherals."
+      - "Tracked IT tasks using Jira and maintained technical documentation in Confluence."
+      - "Collaborated with development teams to improve infrastructure security and performance."
+      - "Monitored infrastructure and proactively identified and resolved incidents."
+      - "Provided technical support to remote teams and managed VPN and internal resource access."
 
-  - title: "Research Assistant"
-    company: "University of Illinois Urbana-Champaign"
-    years: "Jul 2019 - Sep 2019"
-    logo: "/images/uiuc_logo.png"
+  - title: "Network & Security Engineer"
+    company: "Cires Technologies"
+    years: "Mar 2024 - Jul 2024"
+    logo: "/images/cires_logo.png"
+    description:
+      - "Designed and implemented a centralized log management infrastructure."
+      - "Designed log management architecture covering log generation, collection, analysis, storage, and monitoring."
+      - "Deployed and configured an ELK-based SIEM solution for log collection, normalization, and security analysis."
+
 
 # # =====================================================
 # # 🎤 Presentations / Talks Section
@@ -169,8 +214,8 @@ skills:
       logo: "https://upload.wikimedia.org/wikipedia/commons/1/18/ISO_C%2B%2B_Logo.svg"
       proficiency: "Intermediate"
       description: "Programming fundamentals and problem-solving."
-      
- Systems & Infrastructure:
+
+  Systems & Infrastructure:
     - name: "Windows Server"
       logo: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg"
       proficiency: "Advanced"
@@ -200,8 +245,8 @@ skills:
       logo: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Proxmox_Server_Solutions_Logo.svg"
       proficiency: "Intermediate"
       description: "Virtualization and virtual machine management."
-      
-   Networking & Security:
+
+  Networking & Security:
     - name: "Cisco Networking"
       logo: "https://upload.wikimedia.org/wikipedia/commons/0/08/Cisco_logo_blue_2016.svg"
       proficiency: "Advanced"
@@ -220,9 +265,9 @@ skills:
     - name: "TISAX"
       logo: "https://upload.wikimedia.org/wikipedia/commons/2/2a/OOjs_UI_icon_academic-progressive.svg"
       proficiency: "Professional experience"
-      description: "IT security compliance, audit preparation, documentation, and coordination."    
-      
-Cloud & DevOps:
+      description: "IT security compliance, audit preparation, documentation, and coordination."
+
+  Cloud & DevOps:
     - name: "Microsoft Azure"
       logo: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Microsoft_Azure.svg"
       proficiency: "Experienced"
@@ -248,7 +293,7 @@ Cloud & DevOps:
       proficiency: "Experienced"
       description: "DNS management, SSL certificates, firewall rules, and web security."
 
-Monitoring & Cybersecurity:
+  Monitoring & Cybersecurity:
     - name: "Elastic Stack (ELK)"
       logo: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Elasticsearch_logo.svg"
       proficiency: "Experienced"
@@ -263,8 +308,8 @@ Monitoring & Cybersecurity:
       logo: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Nagios_logo.svg"
       proficiency: "Intermediate"
       description: "Network and infrastructure monitoring."
-      
-Web & Databases:
+
+  Web & Databases:
     - name: "HTML & CSS"
       logo: "https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg"
       proficiency: "Intermediate"
@@ -288,20 +333,20 @@ Web & Databases:
   Language:
     - name: "Arabic"
       logo: "https://upload.wikimedia.org/wikipedia/commons/e/e0/OOjs_UI_icon_language-ltr-progressive.svg"
-      proficiency: Native
-      description: "Native speaker"
+      proficiency: "Native"
+      description: "Native speaker with excellent verbal and written communication skills."
 
     - name: "Tamazight"
       logo: "https://upload.wikimedia.org/wikipedia/commons/e/e0/OOjs_UI_icon_language-ltr-progressive.svg"
-      proficiency: Native
-      description: "Native speaker of Tamazight, an Indigenous Amazigh language widely spoken in Morocco, particularly in the Atlas Mountains."
-      
+      proficiency: "Native"
+      description: "Native speaker of Tamazight, an Indigenous Amazigh language spoken in Morocco, particularly in the Atlas Mountains."
+
     - name: "English"
       logo: "https://upload.wikimedia.org/wikipedia/commons/e/e0/OOjs_UI_icon_language-ltr-progressive.svg"
-      proficiency: Professional proficiency
-      description: "Comfortable communicating in professional environments, including meetings, technical discussions, and written correspondence"
+      proficiency: "Professional proficiency"
+      description: "Professional communication skills, including technical discussions, meetings, and written correspondence."
 
     - name: "French"
       logo: "https://upload.wikimedia.org/wikipedia/commons/e/e0/OOjs_UI_icon_language-ltr-progressive.svg"
-      proficiency: Professional proficiency
-      description: "Able to communicate professionally in meetings, emails, and everyday workplace interactions."
+      proficiency: "Professional proficiency"
+      description: "Professional communication skills, including workplace meetings, emails, and everyday interactions."
