@@ -39,15 +39,14 @@ profile:
 
 
   # you can use HTML syntax here (e.g. <br/>, <a>, <strong>, ...)
-  biography: |
-    Hi! I'm <strong>Hamza ACHAHBOUNE</strong>, an <em>IT Engineer</em> passionate about technology, cybersecurity, artificial intelligence, and innovation.
-    With an engineering background in Networks and Computer Science, I have hands-on experience in IT infrastructure, cloud computing, system administration, networking, and cybersecurity. Throughout my journey, I've worked on projects involving <em>SIEM, centralized log management, infrastructure automation, cloud environments, and network security</em>.
-    I'm particularly interested in exploring how emerging technologies can solve real-world challenges. My interests include <em>AI-powered solutions, cybersecurity, and smart agriculture</em>, especially the use of technology to make farming more efficient, sustainable, and intelligent.
-    <div class="my-2"></div>
-    My ambition goes beyond keeping up with technological progress. I want to contribute to the evolution of Morocco's tech ecosystem by building practical solutions, exploring new ideas, and helping transform innovation into real-world impact.
-    I'm always learning, experimenting, and looking for opportunities to turn ideas into solutions.
-    <div class="my-2"></div>
-    Thanks for visiting my portfolio! Feel free to <a href="mailto:hamzaachahboune1949@gmail.com" target="_blank" rel="noopener noreferrer">get in touch</a>. I'm always happy to connect, exchange ideas, and collaborate.
+biography: |
+  Hi! I'm <strong>Hamza ACHAHBOUNE</strong>, an <em>IT Engineer</em> passionate about technology, cybersecurity, artificial intelligence, and innovation.
+  With a background in Networks and Computer Science, I have hands-on experience in IT infrastructure, cloud computing, system administration, networking, and cybersecurity.
+  I'm particularly interested in <em>AI-powered solutions, smart agriculture, and emerging technologies</em> that solve real-world challenges.
+  <div class="my-2"></div>
+  My ambition is to contribute to Morocco's tech ecosystem by building practical solutions and turning innovative ideas into meaningful impact. I'm always learning, exploring, and looking for opportunities to grow and collaborate.
+  <div class="my-2"></div>
+  Feel free to <a href="mailto:hamzaachahboune1949@gmail.com" target="_blank" rel="noopener noreferrer">get in touch</a>! I'm always happy to connect, exchange ideas, and collaborate.
 
 
 # # =====================================================
