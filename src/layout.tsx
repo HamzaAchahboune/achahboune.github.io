@@ -29,7 +29,7 @@ export default function Layout() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              Showlit Template
+              H.Achahboune
             </a>
           </Button>
         </footer>
