@@ -25,7 +25,7 @@ export default function Layout() {
           Created by
           <Button asChild variant="link" className="p-0 ml-1">
             <a
-              href="https://github.com/pm25/showlit"
+              href="https://www.linkedin.com/in/achahboune-hamza/"
               target="_blank"
               rel="noopener noreferrer"
             >
