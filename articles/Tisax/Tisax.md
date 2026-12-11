@@ -6,8 +6,6 @@ tags: ["tisax", "isa2027", "automotive", "information-security", "iso-27001"]
 
 If you work with a German car maker, or with a supplier to one, sooner or later someone will ask you: **"Do you have TISAX?"**
 
-This is my first post on the blog, so I want to start with a topic that sits right at the center of my work: information security in the automotive supply chain. Let's break TISAX down in plain language.
-
 ## What is TISAX?
 
 **TISAX** stands for **Trusted Information Security Assessment Exchange**. It is an assessment and exchange mechanism created for the automotive industry and governed by the **ENX Association**. The first participants registered in 2016.
@@ -89,7 +87,7 @@ If you already hold a TISAX label, there is nothing to do right now: it stays va
 
 ## Final thoughts
 
-TISAX can look like a heavy compliance exercise, but done well it simply raises the security maturity of the whole company, and it opens doors in the automotive market. In upcoming posts I'll go deeper into the ISA controls, scoping, and how to prepare for the assessment step by step.
+TISAX can look like a heavy compliance exercise, but done well it simply raises the security maturity of the whole company, and it opens doors in the automotive market. 
 
 
 ---
