@@ -1,11 +1,7 @@
 ---
-layout: post
 title: "TISAX Explained: What It Is, Who Needs It, and What Changes with ISA2027"
-date: 2026-12-11 09:00:00 +0000
-author: Hamza Achahboune
-categories: [cybersecurity, compliance]
-tags: [TISAX, ISA2027, automotive, information-security, ISO-27001, ENX]
-description: "A practical introduction to TISAX, the information security assessment standard of the automotive industry, and what the new ISA2027 catalogue means for you."
+summary: "A practical introduction to TISAX, the information security assessment standard of the automotive industry, and what the new ISA2027 catalogue means for you."
+tags: ["tisax", "isa2027", "automotive", "information-security", "iso-27001"]
 ---
 
 If you work with a German car maker, or with a supplier to one, sooner or later someone will ask you: **"Do you have TISAX?"**
