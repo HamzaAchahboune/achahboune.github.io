@@ -16,8 +16,8 @@
 #   categoryId  → data-category-id
 # =====================================================
 
-giscus:
-  repo: "pm25/showlit" # data-repo
-  repoId: "R_kgDONgMOyA" # data-repo-id
-  category: "General" # data-category
-  categoryId: "DIC_kwDONgMOyM4Cq4Ga" # data-category-id
+#giscus:
+#  repo: "pm25/showlit" # data-repo
+#  repoId: "R_kgDONgMOyA" # data-repo-id
+#  category: "General" # data-category
+#  categoryId: "DIC_kwDONgMOyM4Cq4Ga" # data-category-id
