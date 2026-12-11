@@ -48,13 +48,13 @@ profile:
 
 
 education:
-  - degree: "State Engineer's Degree in Network and Computer Science"
-    school: "Moroccan School of Engineering (EMSI), Tangier, Morocco"
+  - degree: "Engineer in Network and Computer Science"
+    school: "Moroccan School of Engineering"
     years: "2021 - 2024"
     logo: "https://upload.wikimedia.org/wikipedia/commons/2/2a/OOjs_UI_icon_academic-progressive.svg"
 
-  - degree: "Specialized Technician Diploma in Network and Computer Science"
-    school: "Specialized Institute of Applied Technology (ISTA), Khenifra, Morocco"
+  - degree: "Diploma in Network and Computer Science"
+    school: "Specialized Institute of Applied Technology"
     years: "2019 - 2021"
     logo: "https://upload.wikimedia.org/wikipedia/commons/2/2a/OOjs_UI_icon_academic-progressive.svg"
 
@@ -254,7 +254,7 @@ skills:
       proficiency: "Intermediate"
       description: "Firewall administration, network security, VPNs, and access control."
 
-  Cloud & DevOps:
+  Cloud:
     - name: "Microsoft Azure"
       logo: "https://upload.wikimedia.org/wikipedia/commons/f/fa/Microsoft_Azure.svg"
       proficiency: "Experienced"
@@ -301,7 +301,7 @@ skills:
       proficiency: "Professional experience"
       description: "IT security compliance, audit preparation, documentation, and coordination."
 
-  Web & Databases:
+  Web:
     - name: "HTML & CSS"
       logo: "https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg"
       proficiency: "Intermediate"
