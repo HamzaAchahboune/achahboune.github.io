@@ -6,8 +6,8 @@
 # =====================================================
 
 sidebar:
-  userName: "[Your Name]" # Name displayed at the top of the sidebar
-  profileImage: https://github.com/shadcn.png # Profile image URL
+  userName: "Hamza Achahboune" # Name displayed at the top of the sidebar
+  profileImage: /images/hamzapic.png  # Profile image URL
   sections:
     - title: About Me
       url: ""
