@@ -291,11 +291,6 @@ skills:
       proficiency: "Intermediate"
       description: "Infrastructure monitoring, availability tracking, and incident detection."
 
-    - name: "Nagios"
-      logo: "https://upload.wikimedia.org/wikipedia/commons/a/a1/Nagios_logo.svg"
-      proficiency: "Intermediate"
-      description: "Network and infrastructure monitoring."
-
     - name: "TISAX"
       logo: "https://upload.wikimedia.org/wikipedia/commons/2/2a/OOjs_UI_icon_academic-progressive.svg"
       proficiency: "Professional experience"
