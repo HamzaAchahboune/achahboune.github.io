@@ -21,11 +21,11 @@ sidebar:
         name: LuWrench
         package: "react-icons/lu"
 
-    - title: Publications
-      url: "publications"
-      icon:
-        name: LuLibraryBig
-        package: "react-icons/lu"
+    #- title: Publications
+      #url: "publications"
+      #icon:
+        #name: LuLibraryBig
+        #package: "react-icons/lu"
 
     - title: Articles
       url: "articles"
@@ -33,14 +33,14 @@ sidebar:
         name: LuNewspaper
         package: "react-icons/lu"
 
-    - title: Movies
-      url: "movies"
-      icon:
-        name: LuClapperboard
-        package: "react-icons/lu"
+    #- title: Movies
+      #url: "movies"
+      #icon:
+        #name: LuClapperboard
+        #package: "react-icons/lu"
 
-    - title: Music
-      url: "music"
-      icon:
-        name: LuMusic
-        package: "react-icons/lu"
+    #- title: Music
+      #url: "music"
+      #icon:
+        #name: LuMusic
+        #package: "react-icons/lu"
