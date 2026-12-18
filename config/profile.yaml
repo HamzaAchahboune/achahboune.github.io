@@ -94,7 +94,7 @@ workExperience:
   - title: "Systems Administrator"
     company: "Mavistro"
     years: "Jul 2024 - Mar 2026"
-    logo: "/images/connection-internet-communication-svgrepo-com.svg"
+    logo: "/images/work-svgrepo-com.svg"
     description:
       - "Managed Microsoft Azure infrastructure, including virtual machines and cloud networking."
       - "Administered Microsoft 365 users, licenses, and mailboxes through the admin portal and PowerShell."
@@ -115,7 +115,7 @@ workExperience:
   - title: "Network & Security Engineer"
     company: "Cires Technologies"
     years: "Mar 2024 - Jul 2024"
-    logo: "/images/connection-internet-communication-svgrepo-com.svg"
+    logo: "/images/work-svgrepo-com.svg"
     description:
       - "Designed and implemented a centralized log management infrastructure."
       - "Designed log management architecture covering log generation, collection, analysis, storage, and monitoring."
