@@ -224,7 +224,7 @@ skills:
       description: "User and group management, authentication, Group Policy, and access control."
 
     - name: "Microsoft 365"
-      logo: "https://cdn.worldvectorlogo.com/logos/microsoft-365.svg"
+      logo: "https://upload.wikimedia.org/wikipedia/commons/0/0e/Microsoft_365_%282022%29.svg"
       proficiency: "Advanced"
       description: "Administration of users, licenses, mailboxes, and services using the admin portal and PowerShell."
 
@@ -232,11 +232,6 @@ skills:
       logo: "https://upload.wikimedia.org/wikipedia/commons/9/9a/Vmware.svg"
       proficiency: "Experienced"
       description: "Virtual machine management, vSphere, and virtual infrastructure administration."
-
-    - name: "Proxmox"
-      logo: "https://upload.wikimedia.org/wikipedia/commons/3/3a/Proxmox_Server_Solutions_Logo.svg"
-      proficiency: "Intermediate"
-      description: "Virtualization and virtual machine management."
 
   Networking:
     - name: "Cisco Networking"
